@@ -400,7 +400,7 @@
       "proprietario": "Alessandro"
     },
     {
-      "capitano": "Buzz Aldrin",
+      "capitano": "Vittorio Sgarbi",
       "excapitani": [
         "Emma Bonino"
       ],
@@ -510,13 +510,6 @@
           "status": "vivo"
         },
         {
-          "nome": "Juan Carlos I di Spagna",
-          "prezzo": 55,
-          "punti": 0,
-          "rimborso": 0,
-          "status": "vivo"
-        },
-        {
           "nome": "Lele Mora",
           "prezzo": 45,
           "punti": 0,
@@ -526,6 +519,27 @@
         {
           "nome": "Nelson Piquet",
           "prezzo": 10,
+          "punti": 0,
+          "rimborso": 0,
+          "status": "vivo"
+        },
+        {
+          "nome": "Vittorio Sgarbi",
+          "prezzo": 95,
+          "punti": 0,
+          "rimborso": 0,
+          "status": "vivo"
+        },
+        {
+          "nome": "Wiz Khalifa",
+          "prezzo": 10,
+          "punti": 0,
+          "rimborso": 0,
+          "status": "vivo"
+        },
+        {
+          "nome": "Umberto Balsamo",
+          "prezzo": 15,
           "punti": 0,
           "rimborso": 0,
           "status": "vivo"
